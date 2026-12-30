@@ -37,40 +37,6 @@ The project focuses on creating a smooth chat experience with a clean interface,
 - Vite
 - Environment Variables
 
-## ⚙️ Installation & Setup
-
-**1. Clone the repository**
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd ai-chatbot
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Configure the API Key**
-
-Create a `.env` file in the root directory and add:
-
-```env
-VITE_GEMINI_API_KEY=your_api_key_here
-```
-
-**5. Start the development server**
-
-```bash
-npm run dev
-```
-
 Open the local URL displayed in your terminal.
 
 ## 🔐 Security
