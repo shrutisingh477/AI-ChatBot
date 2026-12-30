@@ -37,8 +37,6 @@ The project focuses on creating a smooth chat experience with a clean interface,
 - Vite
 - Environment Variables
 
-Open the local URL displayed in your terminal.
-
 ## 🔐 Security
 
 - API credentials are stored in environment variables instead of being hardcoded in the source file.
