@@ -79,10 +79,6 @@ Open the local URL displayed in your terminal.
 - The `.env` file should not be committed to the GitHub repository.
 - For production-level security, API requests should be handled through a secure backend.
 
-## 📸 Screenshots
-
-Add your project screenshots here to demonstrate the chatbot interface and functionality.
-
 ## 📚 Learning Outcomes
 
 - Learned how to integrate third-party AI APIs.
