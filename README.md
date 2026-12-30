@@ -7,64 +7,93 @@ Currently, two official plugins are available:
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-🤖 AI ChatBot 
+# 🤖 AI Chatbot
 
-A modern AI-powered chatbot built with React and Vite, integrated with Google's Gemini AI API. Get instant intelligent responses to any question with a beautiful, responsive interface.
+An interactive AI-powered chatbot built using React.js and Google Gemini 2.0 Flash API. It allows users to ask questions and receive AI-generated responses through a simple and user-friendly interface.
 
-ChatBot Demo React Vite
+## 🚀 About the Project
 
-✨ Features
+The AI Chatbot is a web-based application designed to provide conversational responses to user queries using Google's Gemini AI model.
 
-🧠 AI-Powered - Integrated with Google Gemini 2.0 Flash API
-💬 Conversational Interface - Natural chat experience
-🎨 Modern UI/UX - Beautiful gradient design with smooth animations
-📱 Responsive Design - Works perfectly on all devices
-🟣 Floating Widget - Non-intrusive corner chatbot
-📝 Text Formatting - Supports markdown-like formatting (bold, bullets, lists)
-⚡ Fast Performance - Built with Vite for lightning-fast development
-🔒 Secure - Environment variables for API key protection
+The project focuses on creating a smooth chat experience with a clean interface, real-time API integration, and dynamic response handling.
 
-🚀 Quick Start
+## ✨ Features
 
-Prerequisites
-Node.js 16+
-npm or yarn
-Google Gemini API Key
+- Interactive chat interface
+- AI-generated responses using Gemini 2.0 Flash
+- Real-time API integration
+- User-friendly and responsive design
+- Loading indicator while generating responses
+- Error handling for API failures
+- Easy-to-use input field for sending messages
 
-⚙️ Configuration
+## 🛠️ Technologies Used
 
-Customizing the Bot
-Welcome Message: Edit the welcome text in App.jsx
-Styling: Modify colors and layout in index.css
-AI Responses: Adjust API parameters in the generateBotResponse function
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Google Gemini API
+- Vite
+- Environment Variables
 
-🎯 Usage
+## ⚙️ Installation & Setup
 
-Click the purple chat button in the bottom-right corner
-Type your question in the input field
-Press Enter or click send to get AI responses
-Close by clicking the X or chat button again
+**1. Clone the repository**
 
-🔧 Development
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
-Available Scripts
-npm run dev - Start development server
-npm run build - Build for production
-npm run preview - Preview production build
-npm run lint - Run ESLint
+**2. Navigate to the project directory**
 
-Key Dependencies
+```bash
+cd ai-chatbot
+```
 
-React 18+ - UI framework
-Vite - Build tool and dev server
-Axios - HTTP client for API calls
-Google Gemini API - AI responses
+**3. Install dependencies**
 
-🐛 Troubleshooting
+```bash
+npm install
+```
 
-Common Issues
-API Key Error: Make sure your .env file has the correct VITE_GEMINI_API_KEY
-Build Fails: Run npm install to ensure all dependencies are installed
-Chatbot Not Responding: Check browser console for API errors
+**4. Configure the API Key**
+
+Create a `.env` file in the root directory and add:
+
+```env
+VITE_GEMINI_API_KEY=your_api_key_here
+```
+
+**5. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🔐 Security
+
+- API credentials are stored in environment variables instead of being hardcoded in the source file.
+- The `.env` file should not be committed to the GitHub repository.
+- For production-level security, API requests should be handled through a secure backend.
+
+## 📸 Screenshots
+
+Add your project screenshots here to demonstrate the chatbot interface and functionality.
+
+## 📚 Learning Outcomes
+
+- Learned how to integrate third-party AI APIs.
+- Improved React component development skills.
+- Understood asynchronous JavaScript and API response handling.
+- Practiced error handling and environment variable configuration.
+- Improved UI development and problem-solving skills.
+
+## 👩‍💻 Author
+
+**Shruti Singh**
 
 Made with ❤️ using React + Vite + Gemini AI
+
